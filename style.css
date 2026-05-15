@@ -1,0 +1,172 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #121213;
+  color: white;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+
+  text-align: center;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #bdbdbd;
+  margin-bottom: 20px;
+}
+
+.hint-container {
+  margin-bottom: 20px;
+}
+
+.hint-container img {
+  width: 180px;
+  height: 260px;
+
+  object-fit: cover;
+
+  border-radius: 15px;
+
+  filter: blur(8px);
+
+  transition: 0.5s;
+}
+
+.hint-container p {
+  margin-top: 15px;
+  font-size: 1rem;
+  color: #d6d6d6;
+}
+
+.board {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0;
+
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+
+  flex-wrap: wrap;
+
+  max-width: 100%;
+}
+.tile {
+  width: 42px;
+  height: 42px;
+
+  border: 2px solid #3a3a3c;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 1.5rem;
+  font-weight: bold;
+
+  text-transform: uppercase;
+
+  border-radius: 8px;
+}
+
+.correct {
+  background: #6aaa64;
+  border: none;
+}
+
+.present {
+  background: #c9b458;
+  border: none;
+}
+
+.absent {
+  background: #787c7e;
+  border: none;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+
+  border: none;
+  border-radius: 10px;
+
+  margin-bottom: 15px;
+
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #6aaa64;
+  color: white;
+
+  font-size: 1rem;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+#message {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 500px) {
+
+  .tile {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  .hint-container img {
+    width: 140px;
+    height: 200px;
+  }
+
+}

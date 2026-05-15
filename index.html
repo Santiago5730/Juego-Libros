@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bookdle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>📚 BOOKDLE</h1>
+    <p class="subtitle">Adivina el libro</p>
+
+    <div class="hint-container">
+      <img id="bookImage" src="" alt="Libro">
+      <p id="hint"></p>
+    </div>
+
+    <div id="board" class="board"></div>
+
+    <input
+      type="text"
+      id="guessInput"
+      maxlength="40"
+      placeholder="Escribe el libro..."
+    />
+
+    <button id="guessBtn">Intentar</button>
+
+    <p id="message"></p>
+
+    <button id="restartBtn" class="hidden">
+      Jugar de nuevo
+    </button>
+
+  </div>
+
+  <script src="books.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
